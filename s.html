@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: beige;
+            margin: 0;
+            height: 200vh;
+        }
+
+        .topPart {
+            background-color: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: white;
+            gap: 200px;
+            height: 100px;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            font: inherit;
+            color: inherit;
+            cursor: pointer;
+
+        }
+
+        .nav-link:hover {
+            opacity: 0.7;
+        }
+
+        .background1 {
+            background-color: #f5f5dc;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .background1>img {
+            position: absolute;
+            inset: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .logodiv {
+            position: fixed;
+            top: -50px;
+            left: 50px;
+            height: 200px;
+            width: 200px;
+            z-index: 2;
+        }
+
+        .logodiv img {
+            position: relative;
+            left: 0px;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .coffeebeanstuf {
+            position: relative;
+            height: 100%;
+            width: 100%;
+        }
+
+        .coffeebeanstuf img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .kohi {
+            position: absolute;
+            height: 620px;
+            width: 620px;
+            top: 60vh;
+            left: 75vw;
+            transform: translate(-50%, -50%);
+        }
+
+        .kohi img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .background2 {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+        }
+        
+
+        .background3 {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .matchadiv {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .matcha {
+            color: #fcf8e8;
+            font-size: 250px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-top: 50px;
+            margin-right: 400px;
+            /* code below for taller text */
+            display: inline-block;
+            transform: scaleY(1.5);
+            transform-origin: bottom;
+        }
+
+        .matchadivforpic {
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            height: 800px;
+            width: 800px;
+            margin-top: 50px;
+            /* background-color: black; */
+            transform: translate(-100%, -50%);
+        }
+
+        .matchadivforpic img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .half1 {
+            background-color: #637545;
+            height: 60vh;
+            width: 100%;
+        }
+
+        .half2 {
+            background-color: #fcf8e8;
+            height: 40vh;
+            width: 100%;
+        }
+
+        .life {
+            position: absolute;
+            left: 200px;
+            font-size: 50px;
+            margin: 0;
+            color: #637545;
+        }
+
+        .small {
+            position: absolute;
+            font-size: 40px;
+            color: #637545;
+            top: 83%;
+            left: 100px;
+        }
+
+        .rests {
+            position: absolute;
+            font-size: 40px;
+            color: #637545;
+            top: 90%;
+            left: 100px;
+        }
+
+        .background4 {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .divformenutext {
+            position: absolute; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-size: 50px;
+            height: 100%;
+            width: 50%;
+            z-index: 3;
+            gap: 1px;
+        }
+
+        .divformenutext h1 {
+            margin: 0;
+        }
+
+        .divbg4 {
+            position: absolute;
+            inset: 0;
+        }
+
+        .e {
+            position: relative;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 40%;
+            background-color: #fcf8e8;
+        }
+
+        .e1 {
+            position: relative;
+            width: 100%;
+            height: 30%;
+            background-color: #c08552;
+        }
+
+        .e2 {
+            position: relative;
+            width: 100%;
+            height: 20%;
+            background-color: #8c5a3c;
+        }
+
+        .e3 {
+            position: relative;
+            width: 100%;
+            height: 10%;
+            background-color: #4b2e2b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background1">
+        <div class="logodiv">
+            <img src="Logo-WHITE.png">
+        </div>
+        <img src="Kohi, chana cafe_HOME-PICTUREjpg.jpg">
+        <div class="coffeebeanstuf">
+            <img src="Kohi, chana cafe_HEADING_COFFEE-BEANS.png">
+            <div class="topPart">
+                <a href="s.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+        <div class="kohi">
+            <img src="Logo-WHITE.png">
+        </div>
+    </div>
+    <div class="background2">
+    </div>
+    <div class="background3">
+        <div class="matchadiv">
+            <div class="matcha">MATCHA</div>
+            <div class="matchadivforpic">
+                <img src="Matcha_homepage.png">
+            </div>
+        </div>
+        <div class="half1"></div>
+        <div class="half2">
+            <div class="life">Life taste better with</div>
+            <div class="somewords">
+                <div class="small">Small-batch. Never rushed</div>
+                <div class="rests">Rests until the exact moment they are meant to be yours.</div>
+            </div>
+        </div>
+    </div>
+    <div class="background4">
+        <div class="divformenutext">
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:white">Our Menu</h1>
+        </div>
+        <div class="divbg4">
+            <div class="e"></div>
+            <div class="e1"></div>
+            <div class="e2"></div>
+            <div class="e3"></div>
+        </div>
+    </div>
+    <script>
+        function redirectToNextPageOnDownScroll(nextPage, delay = 1000) {
+            let lastScrollY = window.scrollY;
+            let redirectTimer = null;
+
+            window.addEventListener('scroll', function () {
+                const currentScrollY = window.scrollY;
+                const scrollingDown = currentScrollY > lastScrollY;
+                const atBottom = window.innerHeight + currentScrollY >= document.documentElement.scrollHeight - 1;
+
+                if (scrollingDown && atBottom && redirectTimer === null) {
+                    redirectTimer = setTimeout(function () {
+                        window.location.href = nextPage;
+                    }, delay);
+                } else if (!scrollingDown || !atBottom) {
+                    clearTimeout(redirectTimer);
+                    redirectTimer = null;
+                }
+
+                lastScrollY = currentScrollY;
+            }, { passive: true });
+        }
+
+        redirectToNextPageOnDownScroll('menu.html');
+    </script>
+</body>
+
+</html>
