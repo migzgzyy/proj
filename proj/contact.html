@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Libre+Baskerville&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: beige;
+            margin: 0;
+        }
+
+        .background1 {
+            background-color: #f5f5dc;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .topPart {
+            background-color: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: white;
+            gap: 200px;
+            height: 100px;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .logodiv {
+            position: fixed;
+            top: -50px;
+            left: 50px;
+            height: 200px;
+            width: 200px;
+            z-index: 2;
+        }
+
+        .logodiv img {
+            position: relative;
+            left: 0px;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            font: inherit;
+            color: inherit;
+            cursor: pointer;
+
+        }
+
+        .nav-link:hover {
+            opacity: 0.7;
+        }
+
+        .contact {
+    background-color: #f5f5dc;   /* was #fff */
+    color: #000;
+    font-family: 'Figtree', Arial, sans-serif;
+    font-size: 20px;
+    padding: 190px 0 110px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+        .contact-inner {
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+
+        .contact-top {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 70px;
+            padding: 0 25px 85px;
+            border-bottom: 1px solid #d9d9d9;
+        }
+
+        .contact-title {
+            margin: -9px 0 0;
+            font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+        }
+
+        .contact-top p {
+            margin: 0 0 30px;
+            line-height: 30px;
+        }
+
+        .contact-top p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-info p {
+            margin-bottom: 0;
+        }
+
+        .contact-top a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* form */
+        .contact-form {
+            padding: 74px 70px 0;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 24px;
+        }
+
+        .field label {
+            display: block;
+            margin-bottom: 12px;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 24px;
+        }
+
+        .req {
+            color: #e5383b;
+            font-weight: 400;
+            margin-left: 2px;
+        }
+
+        .field input,
+        .field textarea {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            border: 1px solid #8c8c8c;
+            border-radius: 8px;
+            background: #fff;
+            padding: 0 20px;
+            font-family: inherit;
+            font-size: 20px;
+            color: #000;
+        }
+
+        .field input {
+            height: 60px;
+        }
+
+        .field textarea {
+            height: 172px;
+            padding: 16px 20px;
+            resize: vertical;
+        }
+
+        .field input::placeholder,
+        .field textarea::placeholder {
+            color: #8a8a8a;
+        }
+
+        .field input:focus-visible,
+        .field textarea:focus-visible {
+            outline: 2px solid #1b3a5c;
+            outline-offset: 1px;
+        }
+
+        .send-btn {
+            display: block;
+            height: 60px;
+            margin-top: 20px;
+            padding: 0 20px;
+            border: none;
+            border-radius: 4px;
+            background-color: #1b3a5c;
+            color: #fff;
+            font-family: inherit;
+            font-size: 20px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .send-btn:hover {
+            background-color: #26507d;
+        }
+
+        .send-btn:focus-visible {
+            outline: 2px solid #1b3a5c;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 900px) {
+            .contact {
+                padding-top: 170px;
+            }
+
+            .contact-top {
+                grid-template-columns: 1fr;
+                gap: 24px;
+                padding-bottom: 40px;
+            }
+
+            .contact-top p {
+                margin-bottom: 0;
+                
+            }
+
+            .contact-form {
+                padding: 40px 25px 0;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="background1">
+        <div class="logodiv">
+            <img src="Logo-WHITE.png" alt="Kohi, Chana Cafe logo">
+        </div>
+        <div class="topPart">
+            <a href="s.html" class="nav-link">Home</a>
+            <a href="menu.html" class="nav-link">Menu</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+
+        <section class="contact">
+            <div class="contact-inner">
+                <div class="contact-top">
+                    <h1 class="contact-title">Contact Us</h1>
+
+                    <div class="contact-info">
+                        <p><a>amantelouemiguel@gmail.com</a></p>
+                        <p><a>tsutomumune30@gmail.com</a></p>
+                        <p><a>max.eorrr@gmail.com</a></p>
+                        <p><a>alexanderagaton444@gmail.com</a></p>
+                    </div>
+
+                    <address class="contact-info" style="font-style: normal;">
+                        <p>Neptune Street, Golden Country Homes Subdivision, Barangay Alangilan, Batangas City, 4200 Batangas, Philippines<br>
+                    </address>
+                </div>
+
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="Name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="Email" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" placeholder="Message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-btn">SEND</button>
+                </form>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
