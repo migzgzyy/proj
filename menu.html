@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Menu | Kohi, Chana Cafe</title>
+    <style>
+        :root {
+            --ink: #3e392d;
+            --cream: #f7f3e8;
+            --sage: #e4e9d8;
+            --peach: #f2e3d5;
+            --gold: #eee3c5;
+            --lavender: #e9e4ed;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .topPart {
+            background-color: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            font-family: "Times New Roman", serif;
+            color: white;
+            gap: 200px;
+            height: 100px;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .logodiv {
+            position: fixed;
+            top: -50px;
+            left: 50px;
+            height: 200px;
+            width: 200px;
+            z-index: 2;
+        }
+
+        .logodiv img {
+            position: relative;
+            left: 0px;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            font: inherit;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .nav-link:hover {
+            opacity: 0.7;
+        }
+
+        header {
+            padding: 6rem 1rem 1rem;
+            text-align: center
+        }
+
+        h1,
+        h2 {
+            font-family: Georgia, "Times New Roman", serif
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.2rem, 5vw, 3.5rem)
+        }
+
+        main {
+            width: min(900px, 100%);
+            margin: auto;
+            padding: 1rem 1.5rem 4rem;
+        }
+
+        .menu-sections {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .menu-section {
+            margin-top: 2rem;
+            padding-left: .5rem;
+        }
+
+        .menu-section::marker {
+            content: "";
+        }
+
+        h2 {
+            margin: 0 0 1rem;
+            font-size: 1.8rem
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+            gap: 1.25rem;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .menu-card {
+            overflow: hidden;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 5px 18px rgb(62 57 45 / 10%);
+        }
+
+        .image-frame {
+            display: grid;
+            place-items: center;
+            height: 250px;
+            padding: 1.25rem;
+            background: var(--card-color, var(--sage));
+        }
+
+        .image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transform: translateY(-8px);
+        }
+
+        .card-copy {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: .75rem;
+            min-height: 68px;
+            padding: 1rem;
+        }
+
+        h3 {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+
+        h3::before {
+            content: "";
+        }
+
+        .price {
+            flex: 0 0 auto;
+            color: #536441;
+            font-weight: 700
+        }
+    </style>
+</head>
+
+<body>
+    <div class="logodiv">
+        <img src="Logo-WHITE.png" alt="Kohi, Chana Cafe logo">
+    </div>
+    <div class="topPart">
+        <a href="s.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+    <header>
+        <h1>Menu</h1>
+    </header>
+    <main>
+        <ol class="menu-sections">
+            <li class="menu-section">
+                <h2>Coffee</h2>
+                <ul class="menu-grid">
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--peach)"><img
+                                src="MENU ITEMS/Chocolate Smores.png" alt="Iced Chocolate S'mores"></div>
+                        <div class="card-copy">
+                            <h3>Iced Chocolate S'mores</h3><span class="price">₱135</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--gold)"><img src="MENU ITEMS/Americano.png"
+                                alt="Iced Americano"></div>
+                        <div class="card-copy">
+                            <h3>Iced Americano</h3><span class="price">₱90</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--peach)"><img
+                                src="MENU ITEMS/Spanish Latte.png" alt="Iced Spanish Latte"></div>
+                        <div class="card-copy">
+                            <h3>Iced Spanish Latte</h3><span class="price">₱115</span>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="menu-section">
+                <h2>Tea &amp; Refreshers</h2>
+                <ul class="menu-grid">
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--gold)"><img
+                                src="MENU ITEMS/Honey Citron &amp; Ginger.png" alt="Honey Citron &amp; Ginger"></div>
+                        <div class="card-copy">
+                            <h3>Honey Citron &amp; Ginger</h3><span class="price">₱110</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--peach)"><img
+                                src="MENU ITEMS/Peach oolong.png" alt="Peach Oolong"></div>
+                        <div class="card-copy">
+                            <h3>Peach Oolong</h3><span class="price">₱110</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--peach)"><img
+                                src="MENU ITEMS/Passion Fruit.png" alt="Passion Fruit"></div>
+                        <div class="card-copy">
+                            <h3>Passion Fruit</h3><span class="price">₱110</span>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="menu-section">
+                <h2>Matcha Specialties</h2>
+                <ul class="menu-grid">
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--sage)"><img
+                                src="MENU ITEMS/Caramel matcha.png" alt="Caramel Matcha"></div>
+                        <div class="card-copy">
+                            <h3>Caramel Matcha</h3><span class="price">₱149</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--sage)"><img
+                                src="MENU ITEMS/Matcha and chocolate.png" alt="Matcha &amp; Chocolate"></div>
+                        <div class="card-copy">
+                            <h3>Matcha &amp; Chocolate</h3><span class="price">₱140</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--sage)"><img
+                                src="MENU ITEMS/cookies &amp; matcha.png" alt="Cookies &amp; Cream Matcha"></div>
+                        <div class="card-copy">
+                            <h3>Cookies &amp; Cream Matcha</h3><span class="price">₱145</span>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="menu-section">
+                <h2>Bakery &amp; Sweets</h2>
+                <ul class="menu-grid">
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--gold)"><img
+                                src="MENU ITEMS/Herbs &amp; garlic puff.png" alt="Herbs &amp; Garlic-Cheese Puff"></div>
+                        <div class="card-copy">
+                            <h3>Herbs &amp; Garlic-Cheese Puff</h3><span class="price">₱60</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--gold)"><img src="MENU ITEMS/Lemon Roll.png"
+                                alt="Lemon Roll"></div>
+                        <div class="card-copy">
+                            <h3>Lemon Roll</h3><span class="price">₱50</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--peach)"><img
+                                src="MENU ITEMS/Biscoff cake.png" alt="Biscoff Cake Slices"></div>
+                        <div class="card-copy">
+                            <h3>Biscoff Cake Slices</h3><span class="price">₱90</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--lavender)"><img
+                                src="MENU ITEMS/Warabi mochi.png" alt="Warabi Mochi"></div>
+                        <div class="card-copy">
+                            <h3>Warabi Mochi</h3><span class="price">₱90</span>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="menu-section">
+                <h2>Savory</h2>
+                <ul class="menu-grid">
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--sage)"><img src="MENU ITEMS/kimbap.png"
+                                alt="Gimbap"></div>
+                        <div class="card-copy">
+                            <h3>Gimbap</h3><span class="price">₱80</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--sage)"><img src="MENU ITEMS/Onigiri.png"
+                                alt="Onigiri"></div>
+                        <div class="card-copy">
+                            <h3>Onigiri</h3><span class="price">₱75</span>
+                        </div>
+                    </li>
+                    <li class="menu-card">
+                        <div class="image-frame" style="--card-color:var(--peach)"><img src="MENU ITEMS/Gyoza.png"
+                                alt="Gyoza"></div>
+                        <div class="card-copy">
+                            <h3>Gyoza</h3><span class="price">₱99</span>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        </ol>
+    </main>
+    <script>
+        function redirectToNextPageOnDownScroll(nextPage, delay = 1000) {
+            let lastScrollY = window.scrollY;
+            let redirectTimer = null;
+
+            window.addEventListener('scroll', function () {
+                const currentScrollY = window.scrollY;
+                const scrollingDown = currentScrollY > lastScrollY;
+                const atBottom = window.innerHeight + currentScrollY >= document.documentElement.scrollHeight - 1;
+
+                if (scrollingDown && atBottom && redirectTimer === null) {
+                    redirectTimer = setTimeout(function () {
+                        window.location.href = nextPage;
+                    }, delay);
+                } else if (!scrollingDown || !atBottom) {
+                    clearTimeout(redirectTimer);
+                    redirectTimer = null;
+                }
+
+                lastScrollY = currentScrollY;
+            }, { passive: true });
+        }
+
+        redirectToNextPageOnDownScroll('contact.html');
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: beige;
+            margin: 0;
+            height: 200vh;
+            overflow-x: hidden;
+        }
+
+        .topPart {
+            background-color: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: white;
+            gap: 200px;
+            height: 100px;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            font: inherit;
+            color: inherit;
+            cursor: pointer;
+
+        }
+
+        .nav-link:hover {
+            opacity: 0.7;
+        }
+
+        .background1 {
+            background-color: #f5f5dc;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .background1>img {
+            position: absolute;
+            inset: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .logodiv {
+            position: fixed;
+            top: -50px;
+            left: 50px;
+            height: 200px;
+            width: 200px;
+            z-index: 2;
+        }
+
+        .logodiv img {
+            position: relative;
+            left: 0px;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .coffeebeanstuf {
+            position: relative;
+            height: 100%;
+            width: 100%;
+        }
+
+        .coffeebeanstuf img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .kohi {
+            position: absolute;
+            height: 620px;
+            width: 620px;
+            top: 60vh;
+            left: 75vw;
+            transform: translate(-50%, -50%);
+        }
+
+        .kohi img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .middlebg1 {
+            position: relative;
+            background-color: #4b2e2b;
+            height: 100vh;
+            width: 100%;
+            padding-top: 1px;
+            padding-bottom: 1px;
+        }
+
+        .holderforimg {
+            position: relative;
+            top: 10%;
+            left: 50%;
+            transform: translate(-50%, 0);
+            height: 50%;
+            width: 50%;
+            margin: 0;
+        }
+
+        .holderforimg img {
+            object-fit: cover;
+            height: 100%;
+            width: 100%;
+        }
+
+        .middlebg1 p {
+            position: absolute;
+            color: #f5f5dc;
+            margin: 0;
+            top: 55%;
+            margin-left: 120px;
+            margin-right: 120px;
+            font-size: 48px;
+            text-align: center;
+        }
+
+        .middlebg2 {
+            position: relative;
+            display: flex;
+            gap: 0;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .bg2-1,
+        .bg2-2,
+        .bg2-3 {
+            position: relative;
+            flex: 1;
+            height: 100%;
+        }
+
+        .bg2-1 {
+            position: relative;
+            background-color: #f5f5dc;
+        }
+
+        .bg2-1 h3 {
+            position: relative;
+            text-align: center;
+            font-size: 55px;
+            margin-top: 55%;
+            margin-right: 30px;
+            margin-left: 30px;
+        }
+
+        .textholder1 {
+            position: absolute;
+            color: #fc7b51;
+            text-align: center;
+            width: 100%;
+            height: 100px;
+            font-size: 24px;
+            top: 10px;
+        }
+
+        .textholder2 {
+            position: absolute;
+            color: #fc7b51;
+            font-family: 'Impact', 'Arial Narrow', sans-serif;
+            letter-spacing: 1px;
+            margin-top: 25px;
+            text-align: center;
+            width: 100%;
+            height: 100px;
+            font-size: 36px;
+            top: 10px;
+        }
+
+        .textholder3 {
+            position: absolute;
+            color: #fc7b51;
+            font-family: 'Brush Script MT', 'Segoe Script', cursive;
+            margin-top: 125px;
+            text-align: center;
+            width: 100%;
+            height: 100px;
+            font-size: 24px;
+            top: 10px;
+        }
+
+        .bg2-2 {
+            position: relative;
+            background-color: #bfac95;
+        }
+
+        .bg2-2 h3 {
+            text-align: center;
+            font-size: 55px;
+            margin-top: 100px;
+            margin-left: 80px;
+            margin-right: 80px;
+        }
+
+        .bg2textholder1 {
+            color: #fc7b51;
+            /* font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; */
+            position: absolute;
+            top: 62%;
+            left: 10%;
+            font-size: 36px;
+        }
+
+        .bg2textholder2 {
+            color: #fc7b51;
+            font-family: 'Impact', 'Arial Narrow', sans-serif;
+            letter-spacing: 1px;
+            position: absolute;
+            top: 70%;
+            left: 30%;
+            font-size: 36px;
+        }
+
+        .bg2textholder3 {
+            color: #fc7b51;
+            font-family: 'Brush Script MT', 'Segoe Script', cursive;
+            position: absolute;
+            top: 80%;
+            left: 20%;
+            font-size: 24px;
+        }
+
+        .bg2-3 {
+            position: relative;
+            background-color: #8c7764;
+        }
+
+        .bg2-3 h3 {
+            position: relative;
+            text-align: center;
+            font-size: 55px;
+            margin-top: 60%;
+            margin-right: 40px;
+            margin-left: 40px;
+        }
+
+        .bg3textholder1 {
+            color: #ffbd59;
+            /* font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; */
+            position: absolute;
+            left: 5%;
+            font-size: 36px;
+        }
+
+        .bg3textholder2 {
+            color: #ffbd59;
+            font-family: 'Impact', 'Arial Narrow', sans-serif;
+            letter-spacing: 1px;
+            position: absolute;
+            top: 8%;
+            left: 25%;
+            font-size: 36px;
+        }
+
+        .bg3textholder3 {
+            color: #ffbd59;
+            font-family: 'Brush Script MT', 'Segoe Script', cursive;
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            font-size: 56px;
+        }
+
+
+        .background3 {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .matchadiv {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .matcha {
+            color: #fcf8e8;
+            font-size: 250px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-top: 50px;
+            margin-right: 400px;
+            /* code below for taller text */
+            display: inline-block;
+            transform: scaleY(1.5);
+            transform-origin: bottom;
+        }
+
+        .matchadivforpic {
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            height: 800px;
+            width: 800px;
+            margin-top: 50px;
+            /* background-color: black; */
+            transform: translate(-100%, -50%);
+        }
+
+        .matchadivforpic img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .half1 {
+            background-color: #637545;
+            height: 60vh;
+            width: 100%;
+        }
+
+        .half2 {
+            background-color: #fcf8e8;
+            height: 40vh;
+            width: 100%;
+        }
+
+        .life {
+            position: absolute;
+            left: 200px;
+            font-size: 50px;
+            margin: 0;
+            color: #637545;
+        }
+
+        .small {
+            position: absolute;
+            font-size: 40px;
+            color: #637545;
+            top: 83%;
+            left: 100px;
+        }
+
+        .rests {
+            position: absolute;
+            font-size: 40px;
+            color: #637545;
+            top: 90%;
+            left: 100px;
+        }
+
+        .background4half {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 120vh;
+            width: 100%;
+        }
+
+        .imgholder1 {
+            position: absolute;
+            top: 100px;
+            left: -100px;
+            height: 50%;
+            width: 50%;
+        }
+
+        .imgholder1 img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .imgholder2 {
+            position: absolute;
+            transform: rotate(45deg);
+            z-index: -1;
+            top: -400px;
+            left: 300px;
+            height: 1000px;
+            width: 1000px;
+        }
+
+        .imgholder3 img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .imgholder3 {
+            position: absolute;
+            top: 10px;
+            left: 300px;
+            height: 1000px;
+            width: 1000px;
+        }
+
+        .imgholder4 img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .imgholder4 {
+            position: absolute;
+            top: 40px;
+            left: 700px;
+            height: 700px;
+            width: 700px;
+        }
+
+        .imgholder5 img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .imgholder5 {
+            position: absolute;
+            transform: rotate(45deg);
+            z-index: -1;
+            top: 300px;
+            left: 60%;
+            height: 1000px;
+            width: 1000px;
+        }
+
+        .imgholder2 img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        /* ---------- Curved text (p1-p4) ---------- */
+
+        /* p1-p3: stacked crescents under the whisk (same width + centered = same arc center) */
+        .background4half p1,
+        .background4half p2,
+        .background4half p3 {
+            position: absolute;
+            left: 146px;
+            width: 300px;
+            text-align: center;
+            white-space: nowrap;
+            font-size: 36px;
+            color: black;
+        }
+
+        .background4half p1 {
+            top: 400px;
+            --r: 270px;
+            --step: 3.3deg;
+        }
+
+        .background4half p2 {
+            top: 445px;
+            --r: 315px;
+            --step: 2.9deg;
+        }
+
+        .background4half p3 {
+            top: 490px;
+            --r: 360px;
+            --step: 2.3deg;
+        }
+
+        /* p4: hugs the bottom edge of the gyoza plate */
+        .background4half p4 {
+            position: absolute;
+            left: 632px;
+            top: 730px;
+            width: 420px;
+            text-align: center;
+            white-space: nowrap;
+            font-size: 36px;
+            color: black;
+            --r: 280px;
+            --step: 3.1deg;
+        }
+
+        /* the curve itself: each letter is moved/rotated along an arc (edges rise, middle dips = smile) */
+        .background4half p1 span,
+        .background4half p2 span,
+        .background4half p3 span,
+        .background4half p4 span {
+            display: inline-block;
+            white-space: pre;
+            --a: calc((var(--i) - (var(--n) - 1) / 2) * var(--step));
+            transform-origin: center;
+            transform: translateY(calc(var(--r) * (cos(var(--a)) - 1))) rotate(calc(var(--a) * -1));
+        }
+
+        .background5 {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+        }
+
+
+        .divformenutext {
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-size: 50px;
+            height: 100%;
+            width: 50%;
+            z-index: 3;
+            gap: 1px;
+        }
+
+        .divformenutext h1 {
+            margin: 0;
+        }
+
+        .divbg5 {
+            position: absolute;
+            inset: 0;
+        }
+
+        .e {
+            position: relative;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 40%;
+            background-color: #fcf8e8;
+        }
+
+        .e1 {
+            position: relative;
+            width: 100%;
+            height: 30%;
+            background-color: #c08552;
+        }
+
+        .e2 {
+            position: relative;
+            width: 100%;
+            height: 20%;
+            background-color: #8c5a3c;
+        }
+
+        .e3 {
+            position: relative;
+            width: 100%;
+            height: 10%;
+            background-color: #4b2e2b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background1">
+        <div class="logodiv">
+            <img src="Logo-WHITE.png">
+        </div>
+        <img src="Kohi, chana cafe_HOME-PICTUREjpg.jpg">
+        <div class="coffeebeanstuf">
+            <img src="Kohi, chana cafe_HEADING_COFFEE-BEANS.png">
+            <div class="topPart">
+                <a href="s.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="contacRt.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+        <div class="kohi">
+            <img src="Logo-WHITE.png">
+        </div>
+    </div>
+    <div class="middlebg1">
+        <div class="holderforimg">
+            <img src="Logo_HOMEPAGE2.png">
+        </div>
+        <p>a Japanese x korean inspired cafe with
+            drinks and foods that lets you
+            experience the fusion of two different
+            cuisines! Explore many flavors and enjoy
+            the feeling of being immersed in its vast
+            cultures!
+        </p>
+    </div>
+    <div class="middlebg2">
+        <div class="bg2-1">
+            <div class="textholder1">
+                <h1>Unique Flavors</h1>
+            </div>
+            <div class="textholder2">
+                <h1>Unique Flavors</h1>
+            </div>
+            <div class="textholder3">
+                <h1>Unique Flavors</h1>
+            </div>
+            <h3>Kohi Chana’s locally sourced ingredients would make your taste buds indulge the flavor</h3>
+        </div>
+        <div class="bg2-2">
+            <h3>Does not only make your tummy happy, but also your money</h3>
+            <div class="bg2textholder1">
+                <h1>Quality </h1>
+            </div>
+            <div class="bg2textholder2">
+                <h1>Caliber</h1>
+            </div>
+            <div class="bg2textholder3">
+                <h1>Top notch</p1>
+            </div>
+        </div>
+        <div class="bg2-3">
+            <div class="bg3textholder1">
+                <h1>Made to </h1>
+            </div>
+            <div class="bg3textholder2">
+                <h1>Satisfy</h1>
+            </div>
+            <div class="bg3textholder3">
+                <h1>Love</p1>
+            </div>
+            <h3>Only gets from the highest, best quality the market has to offer</h3>
+        </div>
+    </div>
+    <div class="background3">
+        <div class="matchadiv">
+            <div class="matcha">MATCHA</div>
+            <div class="matchadivforpic">
+                <img src="Matcha_homepage.png">
+            </div>
+        </div>
+        <div class="half1"></div>
+        <div class="half2">
+            <div class="life">Life taste better with</div>
+            <div class="somewords">
+                <div class="small">Small-batch. Never rushed</div>
+                <div class="rests">Rests until the exact moment they are meant to be yours.</div>
+            </div>
+        </div>
+    </div>
+    <div class="background4half">
+        <div class="imgholder1">
+            <img src="img1.png">
+        </div>
+        <div class="imgholder2">
+            <img src="img2.png">
+        </div>
+        <div class="imgholder3">
+            <img src="img3.png">
+        </div>
+        <div class="imgholder4">
+            <img src="img4.png">
+        </div>
+        <div class="imgholder5">
+            <img src="img2.png">
+        </div>
+        <p1 style="--n:15"><span style="--i:0">C</span><span style="--i:1">h</span><span style="--i:2">i</span><span
+                style="--i:3">l</span><span style="--i:4">l</span><span style="--i:5">e</span><span
+                style="--i:6">d</span><span style="--i:7">&nbsp;</span><span style="--i:8">c</span><span
+                style="--i:9">a</span><span style="--i:10">r</span><span style="--i:11">a</span><span
+                style="--i:12">m</span><span style="--i:13">e</span><span style="--i:14">l</span></p1>
+        <p2 style="--n:12"><span style="--i:0">W</span><span style="--i:1">h</span><span style="--i:2">i</span><span
+                style="--i:3">s</span><span style="--i:4">k</span><span style="--i:5">e</span><span
+                style="--i:6">d</span><span style="--i:7">&nbsp;</span><span style="--i:8">i</span><span
+                style="--i:9">n</span><span style="--i:10">t</span><span style="--i:11">o</span></p2>
+        <p3 style="--n:12"><span style="--i:0">i</span><span style="--i:1">c</span><span style="--i:2">e</span><span
+                style="--i:3">d</span><span style="--i:4">&nbsp;</span><span style="--i:5">m</span><span
+                style="--i:6">a</span><span style="--i:7">t</span><span style="--i:8">c</span><span
+                style="--i:9">h</span><span style="--i:10">a</span><span style="--i:11">!</span></p3>
+        <p4 style="--n:19"><span style="--i:0">C</span><span style="--i:1">r</span><span style="--i:2">a</span><span
+                style="--i:3">f</span><span style="--i:4">t</span><span style="--i:5">y</span><span
+                style="--i:6">&nbsp;</span><span style="--i:7">c</span><span style="--i:8">o</span><span
+                style="--i:9">m</span><span style="--i:10">b</span><span style="--i:11">o</span><span
+                style="--i:12">&nbsp;</span><span style="--i:13">a</span><span style="--i:14">l</span><span
+                style="--i:15">e</span><span style="--i:16">r</span><span style="--i:17">t</span><span
+                style="--i:18">!</span></p4>
+        <!-- <p5>Try now!</p5> -->
+        <!-- <p6>Pork Gyoza</p6> -->
+        <!-- <h1>Must try!</h1> -->
+    </div>
+    <div class="background5">
+        <div class="divformenutext">
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:#4b2e2b">Our Menu</h1>
+            <h1 style="color:white">Our Menu</h1>
+        </div>
+        <div class="divbg5">
+            <div class="e"></div>
+            <div class="e1"></div>
+            <div class="e2"></div>
+            <div class="e3"></div>
+        </div>
+    </div>
+    <script>
+        function redirectToNextPageOnDownScroll(nextPage, delay = 1000) {
+            let lastScrollY = window.scrollY;
+            let redirectTimer = null;
+
+            window.addEventListener('scroll', function () {
+                const currentScrollY = window.scrollY;
+                const scrollingDown = currentScrollY > lastScrollY;
+                const atBottom = window.innerHeight + currentScrollY >= document.documentElement.scrollHeight - 1;
+
+                if (scrollingDown && atBottom && redirectTimer === null) {
+                    redirectTimer = setTimeout(function () {
+                        window.location.href = nextPage;
+                    }, delay);
+                } else if (!scrollingDown || !atBottom) {
+                    clearTimeout(redirectTimer);
+                    redirectTimer = null;
+                }
+
+                lastScrollY = currentScrollY;
+            }, {passive: true});
+        }
+
+        redirectToNextPageOnDownScroll('menu.html');
+    </script>
+</body>
+
+</html>
